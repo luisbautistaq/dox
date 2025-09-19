@@ -1,0 +1,17 @@
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\bin\Debug\net9.0\Scrap-DNI-2025.exe
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\bin\Debug\net9.0\Scrap-DNI-2025.deps.json
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\bin\Debug\net9.0\Scrap-DNI-2025.runtimeconfig.json
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\bin\Debug\net9.0\Scrap-DNI-2025.dll
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\bin\Debug\net9.0\Scrap-DNI-2025.pdb
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.csproj.AssemblyReference.cache
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.AssemblyInfoInputs.cache
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.AssemblyInfo.cs
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.csproj.CoreCompileInputs.cache
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DN.BAAE18FD.Up2Date
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.dll
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\refint\Scrap-DNI-2025.dll
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.pdb
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\Scrap-DNI-2025.genruntimeconfig.cache
+C:\Users\bauti\Downloads\Scrap-DNI-2025-master\Scrap-DNI-2025\obj\Debug\net9.0\ref\Scrap-DNI-2025.dll
